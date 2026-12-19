@@ -6,7 +6,7 @@ import { fileURLToPath, URL } from 'node:url';
 
 
 export default defineConfig({
-  base: '/my-site/',
+  base: '/mysite/',
   plugins: [react()],
   resolve: {
     alias: {
